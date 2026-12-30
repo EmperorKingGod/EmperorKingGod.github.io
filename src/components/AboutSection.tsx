@@ -42,7 +42,7 @@ export function AboutSection({ about }: AboutSectionProps) {
             <div>
               <h3 className="subblock-title">
                 <Briefcase size={15} />
-                <span>经历与背景</span>
+                <span>研究历程与方向</span>
               </h3>
               <div className="timeline">
                 {about.timeline.map((item) => (

@@ -645,10 +645,11 @@ img {
 }
 
 .stat-value {
-  font-size: 1.32rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
   font-weight: 700;
   letter-spacing: -0.025em;
   color: var(--text-primary);
+  white-space: nowrap;
 }
 
 .stat-label {
