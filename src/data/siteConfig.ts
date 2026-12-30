@@ -28,8 +28,8 @@ export const siteConfig: SiteConfig = {
     availability: '开放 FPGA 加速、大模型量化与技术交流',
     available: true,
     avatarUrl: '',
-    // 如需公开真实邮箱，请将下方替换为常用联系邮箱
-    email: 'contact@baicang.dev',
+    // 公开联系主邮箱（Gmail）
+    email: 'emperorforworld@gmail.com',
     wechatId: '',
   },
 
@@ -383,18 +383,18 @@ export const siteConfig: SiteConfig = {
         description: 'Qwen3-0.6B AMD KV260 推理原型',
       },
       {
-        name: '电子邮箱',
-        handle: 'contact@baicang.dev',
-        href: 'mailto:contact@baicang.dev',
+        name: 'Gmail',
+        handle: 'emperorforworld@gmail.com',
+        href: 'mailto:emperorforworld@gmail.com',
         icon: 'mail',
-        description: '技术交流与合作联系（可按需替换）',
+        description: '技术交流与合作联系首选',
       },
       {
-        name: '技术笔记',
-        handle: 'FPGA & LLM Notes',
-        href: '#articles',
-        icon: 'book',
-        description: '浏览站内算子与量化实践记录',
+        name: 'QQ 邮箱',
+        handle: '2494647198@qq.com',
+        href: 'mailto:2494647198@qq.com',
+        icon: 'message',
+        description: '国内联系与备用收发邮箱',
       },
     ],
   },
