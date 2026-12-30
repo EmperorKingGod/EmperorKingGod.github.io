@@ -37,13 +37,13 @@ export const siteConfig: SiteConfig = {
     eyebrow: 'FPGA 大模型优化 · 软硬件协同',
     headlinePrefix: '让大语言模型，',
     headlineAccent: '在 FPGA 上高效',
-    headlineSuffix: '落地运行。',
+    headlineSuffix: '运行。',
     bio: '你好，我是白苍，主要专注 FPGA 大模型推理优化。聚焦端侧 LLM 硬件加速、GQA / W8 GEMV 定制算子、低比特量化（PTQ）与 HLS / RTL 全流程协同设计，探索高能效异构推理架构。',
     identityTags: [
       { label: 'FPGA 大模型加速', icon: 'terminal' },
-      { label: 'Vitis HLS / Vivado', icon: 'layers' },
+      { label: 'Vitis HLS', icon: 'layers' },
       { label: 'LLM 量化压缩', icon: 'sparkles' },
-      { label: '软硬件协同设计', icon: 'code' },
+      { label: '软硬件协同', icon: 'code' },
     ],
     primaryCta: {
       label: '查看代表项目',
