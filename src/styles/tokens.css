@@ -1,0 +1,111 @@
+/* ==========================================================================
+   现代极简设计系统 Tokens（支持亮色 / 暗色无缝切换）
+   ========================================================================== */
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* 表面与背景色：温润宣纸白基底，舒适护眼且富层次 */
+  --bg-page: #faf9f6;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f4f3ef;
+  --bg-surface-hover: #f0efe9;
+  --bg-header: rgba(250, 249, 246, 0.82);
+  --bg-overlay: rgba(24, 24, 27, 0.44);
+
+  /* 文字色阶 */
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --text-inverted: #faf9f6;
+
+  /* 强调色：克制松石青黛（Mineral Teal） */
+  --accent: #0f766e;
+  --accent-soft: rgba(15, 118, 110, 0.09);
+  --accent-border: rgba(15, 118, 110, 0.24);
+  --status-dot: #10b981;
+
+  /* 按钮主色（极简高对比炭黑） */
+  --btn-primary-bg: #18181b;
+  --btn-primary-text: #faf9f6;
+  --btn-primary-hover: #27272a;
+
+  /* 线条与边界 */
+  --border-subtle: rgba(24, 24, 27, 0.08);
+  --border-default: rgba(24, 24, 27, 0.13);
+  --border-strong: rgba(24, 24, 27, 0.24);
+
+  /* 轻柔阴影 */
+  --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.04);
+  --shadow-sm: 0 6px 24px -8px rgba(24, 24, 27, 0.08), 0 1px 3px rgba(24, 24, 27, 0.04);
+  --shadow-lg: 0 24px 64px -16px rgba(24, 24, 27, 0.16), 0 4px 16px rgba(24, 24, 27, 0.06);
+
+  /* 背景微妙网格与环境光 */
+  --grid-line: rgba(24, 24, 27, 0.042);
+  --ambient-glow: radial-gradient(60% 45% at 50% 0%, rgba(15, 118, 110, 0.075) 0%, rgba(250, 249, 246, 0) 100%);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* 表面与背景色：静谧黑曜石质感 */
+  --bg-page: #0b0c0e;
+  --bg-surface: #121417;
+  --bg-surface-subtle: #181b20;
+  --bg-surface-hover: #1e2228;
+  --bg-header: rgba(11, 12, 14, 0.8);
+  --bg-overlay: rgba(0, 0, 0, 0.72);
+
+  /* 文字色阶 */
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --text-inverted: #111214;
+
+  /* 强调色：温润青绿荧光点缀 */
+  --accent: #2dd4bf;
+  --accent-soft: rgba(45, 212, 191, 0.11);
+  --accent-border: rgba(45, 212, 191, 0.28);
+  --status-dot: #34d399;
+
+  /* 按钮主色（象牙白反色，极简高级） */
+  --btn-primary-bg: #f4f4f5;
+  --btn-primary-text: #0b0c0e;
+  --btn-primary-hover: #e4e4e7;
+
+  /* 线条与边界 */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.13);
+  --border-strong: rgba(255, 255, 255, 0.26);
+
+  /* 轻柔阴影 */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 12px 32px -12px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 255, 255, 0.03) inset;
+  --shadow-lg: 0 28px 80px -16px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.06);
+
+  /* 背景微妙网格与环境光 */
+  --grid-line: rgba(255, 255, 255, 0.036);
+  --ambient-glow: radial-gradient(58% 44% at 50% 0%, rgba(45, 212, 191, 0.09) 0%, rgba(11, 12, 14, 0) 100%);
+}
+
+:root {
+  /* 字体族：优雅混排 + 完善中文与系统回退 */
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Microsoft YaHei', 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* 尺寸与圆角 */
+  --container-max: 1120px;
+  --header-height: 68px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* 缓动 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+}
